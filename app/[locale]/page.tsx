@@ -9,6 +9,9 @@ import { FadeIn } from "@/components/fade-in";
 import Navbar01 from "./navbar-01/page"
 import FooterPage from "./footer-01/page"
 
+// # elsoy for cloud solution 
+
+
 // Add or remove sections here — each "key" must match an entry under
 // messages/{locale}.json -> menuSections.{key}
 const MENU_SECTIONS = [
